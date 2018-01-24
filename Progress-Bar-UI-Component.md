@@ -6,7 +6,7 @@
 <input type="number" id="percent"/>
 <button id="apply">apply</button>
 </div>
-<div id="placeHolder"></div>
+<div id="placeHolder">
   <div id="progress">
      <span>50%</span>
      <div>
@@ -18,7 +18,7 @@
 
 ### 작성을 위한 기본 Style
 ``` css
-progress {
+.progress {
 	height: 20px;
 	width: 300px;
 	border: 1px solid #000;
@@ -29,7 +29,7 @@ progress {
 	font: 12px gulim;
 }
 
-.progress .bar {
+.progress > div {
 	width: 50%;
 	transition : width 1s;
 	height: 100%;
@@ -50,9 +50,12 @@ progress {
 	width: 100%;
 }
 
-.progress .bar > span {
+.progress > div > span {
 	width: 300px;
 	color: #fff;
 	width: 300px;
 }
 ```
+
+### 작성 예시
+(https://jsfiddle.net/dltpdn/yq1not8s/)
